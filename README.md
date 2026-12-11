@@ -23,6 +23,9 @@ Choose either LSM6DSV / ICM-45686 (Performance) or LSM6DSR (Value) from the list
 > [!IMPORTANT]
 > Purchase 30% more boards (WeMos D1 Mini and TP4056) than what is needed. There is the possibility that components are dead on arrival or get damaged during assembly or soldering.
 
+> [!IMPORTANT]
+> If you purchased a third-party IMU, check the pin arrangement of these IMU boards and ensure they match the PCB layout; additional flywires may be required
+
 > [!NOTE]
 > One order of Resistors, Diodes, Header Pins, and Switches is enough for the entire project.
 
@@ -188,6 +191,8 @@ Choose either LSM6DSV / ICM-45686 (Performance) or LSM6DSR (Value) from the list
 
 <img src="Resources/Images/Assembly/IMU.png">
 
+> [!IMPORTANT]
+> Before soldering your IMU to the circuit board and powering it on, be sure to confirm that your IMU wiring is correct (especially if you purchased it from a third party). Incorrect wiring can damage both the IMU and WeMos D1 Mini
 1. Break a row of header pins with the same amount of through-holes as the IMU breakout board.
 2. Place the header pins in the corresponding through-holes of the PCB.
 3. Solder the pins to the back of the PCB.
